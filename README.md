@@ -1,22 +1,34 @@
-# 안녕하세요, 윤창혁입니다 👋
+# 윤창혁 | Changhyeok Yun
 
-임베디드 · AI 분야를 중심으로 프로젝트를 만들며 성장하고 있습니다.  
-문제를 직접 구현하고 개선하는 과정을 좋아하며, 꾸준히 기록하고 발전하는 개발자를 목표로 합니다.
+Computer Vision · Embedded Systems
 
----
+## 🎓 Education
 
-## 소개
+- **2021.03 ~ 현재 (재학 중)** · 인천대학교 임베디드시스템공학과
 
-- 임베디드 · AI 프로젝트 경험 중심
+## 🧪 Research Experience
 
----
+- **프롬프트 최적화 기반 Few-Shot Segmentation 성능 개선** · KIIS 2026 추계 학회
+  - PR-MaGIC 재현 및 RMS 기반 특징 갱신과 전경·배경 점수를 결합한 마스크 선택 방법 평가
+  - 6개 데이터셋 · 3개 시드에서 평균 mIoU **59.10 → 60.04 (+0.94%p)**
 
-## 기술 스택
+## 🚀 Projects
 
-- **Python**
-- **C**
-- **Git / GitHub**
+- **OMZ · 지하주차장 자율순찰 로봇** · 캡스톤 디자인
+  - ROS 2·Nav2 기반 자율순찰, 차량·보행자 감지, 번호판 기반 불법주차 확인. [GitHub](https://github.com/OMZcapstone/omz_ws)
+- **ESW Contest · 멀티모달 사람 감지 시스템** · 대회 프로젝트
+  - Raspberry Pi에서 RGB 카메라·열화상 카메라·마이크 입력을 결합해 사람의 위치와 방향 추정. [GitHub](https://github.com/ESW-contest/ESW-Contest)
+- **WebRTC 기반 라인트레이싱 RC카** · 팀 프로젝트
+  - 시스템 설계·통합, PiCamera2 영상처리, Arduino PWM 제어 및 조향 알고리즘 최적화 담당
 
----
+## 🛠 Skills
 
-꾸준히 프로젝트를 만들고 기록하며 성장하고 있습니다.
+- **Languages** · Python, C
+- **Computer Vision** · PyTorch, OpenCV
+- **Embedded** · Raspberry Pi, Arduino
+- **Tools** · Git, GitHub
+
+## 🔗 Links
+
+- [GitHub](https://github.com/YUNCHANGHYEOK)
+- [ytprimegoon@gmail.com](mailto:ytprimegoon@gmail.com)
