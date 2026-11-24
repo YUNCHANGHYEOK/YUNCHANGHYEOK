@@ -8,7 +8,7 @@ Computer Vision · Embedded Systems
 
 ## 🧪 Research Experience
 
-- **프롬프트 최적화 기반 Few-Shot Segmentation 성능 개선** · 2026.09 ~ 2026.10
+- **프롬프트 최적화 기반 Few-Shot Segmentation 성능 개선** · 2026.06 ~ 2026.10
   - PR-MaGIC을 재현하고, RMS 기반 특징 갱신과 전경·배경 점수를 결합한 마스크 선택 방법을 평가
   - 6개 데이터셋 · 3개 시드에서 평균 mIoU **59.10 → 60.04 (+0.94%p)**.
   - [KIIS 2026 추계학술대회](https://kiis.or.kr/conference/conference01_1.asp?AC=0) · 2026.11.26 ~ 11.28 개최 예정
